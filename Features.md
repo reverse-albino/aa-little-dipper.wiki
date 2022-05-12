@@ -11,6 +11,10 @@ Little Dipper is a clone of Flickr.
     * Users can comment on pictures
     * Users can update comments on pictures
     * Users can delete comments
+4. Tags
+    * Users can add tags to their images
+    * Users can update tags on their images
+    * Users can delete tags on their images
 4. Albums
     * Users can create albums and add pictures to it
     * View pictures that were added to that album
